@@ -1,0 +1,9 @@
+{
+  "compilerOptions": {
+    "lib": ["ESNext", "DOM"]
+  },
+  "ts-node": {
+    "files": true
+  },
+  "include": ["**/*.ts", "environment.d.ts"]
+}
